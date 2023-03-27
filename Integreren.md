@@ -1,1 +1,4 @@
-Ik heb mijn website met behulp van cyclic live gezet op [deze](https://fair-plum-sockeye-kilt.cyclic.app/) of [deze](https://visualthinking.cyclic.app/) link
+Ik heb mijn website met behulp van cyclic live gezet op onderstaande links
+
+* https://fair-plum-sockeye-kilt.cyclic.app/
+* https://visualthinking.cyclic.app/
