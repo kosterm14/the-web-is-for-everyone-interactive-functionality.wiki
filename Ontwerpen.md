@@ -16,6 +16,8 @@ Er komt na het verzenden een pop-up confirmatie met een kleine tekst en de gepla
 ### Scherm 1.2
 Als er iets fout gaat krijg je een pop-up met een melding dat je comment niet geplaatst is.
 
+Ik ga de pop-ups maken met display of popover
+
 ## Figma ontwerp
 
 Ik begon met het maken van de header en navigatie die zoals hieronder in het figma ontwerp gelijk is bij elke pagina.
