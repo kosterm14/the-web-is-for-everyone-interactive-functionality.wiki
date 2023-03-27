@@ -1,3 +1,6 @@
+* Code/Design review (24/03)
+* Code/Design review (31/03)
+
 ## Code/Design review (24/03)
 We hadden vandaag een code/design review van de eerste versie van onze interactieve toepassing.
 
