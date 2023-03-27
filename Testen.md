@@ -1,0 +1,14 @@
+## Code/Design review (24/03)
+We hadden vandaag een code/design review van de eerste versie van onze interactieve toepassing.
+
+Ik moest van Berat mijn website en code presenteren voor de klas tijdens de workshop omdat ik al werkende comments had.
+
+Hierna gingen we in kleine groepjes aan elkaar presenteren wat we al hadden. Ik zat met Maaike, Rayan, Wesley, Diego en Sander met Berat als leraar.
+
+<img src= "https://user-images.githubusercontent.com/61830362/227905563-4f913feb-c1b4-4768-a651-50f3c367f3b3.jpg" width= 400px>
+
+Hierboven is een foto te zien tijdens mijn uitleg aan het groepje (met Berat links in de hoek).
+
+Ik heb vandaag ook een issue gekregen die [hier](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) te vinden is.
+
+## Code/Design review (31/03)
