@@ -18,6 +18,21 @@ Als er iets fout gaat krijg je een pop-up met een melding dat je comment niet ge
 
 ## Figma ontwerp
 
-Ik begon met het maken van de header en navigatie die gelijk is bij elke pagina.
+Ik begon met het maken van de header en navigatie die zoals hieronder in het figma ontwerp gelijk is bij elke pagina.
 
+[Figma prototype vorige sprint](https://www.figma.com/proto/BcmZb4clafkTX1UM1GN3F2/Prototype-v3-Visual-Thinking-in-het-HBO?node-id=6-716&starting-point-node-id=21%3A995&scaling=scale-down)
 
+Daar kwam dit uit
+
+<img src ="https://user-images.githubusercontent.com/61830362/227894915-778fc283-faad-4f71-8199-64f8b61e0076.png" width= 500px>
+
+Toen voegde ik het formulier toe.
+
+<img src ="https://user-images.githubusercontent.com/61830362/227899887-f5f6d204-8d28-4974-99ba-14e1b30a7347.png" width= 500px>
+
+[Figma prototype nieuwe pagina](https://www.figma.com/file/tjRrdMx5QkQiJ8wHnjmvPs/Feedback?node-id=0%3A1&t=LSWdTTiAO8Lrxzpx-1)
+
+## Uiteindelijke ontwerp
+Ik koos er uiteindelijk ook voor om de geplaatste comments te laten zien op de pagina en ik heb wat decoratieve animaties toegevoegd in de footer.
+
+<img src ="https://user-images.githubusercontent.com/61830362/227901945-e092e03b-73ba-4e5d-8645-0dc77e26915c.png" width= 500px>
