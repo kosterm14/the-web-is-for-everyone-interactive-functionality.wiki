@@ -1,5 +1,5 @@
 * [User story](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#user-story)
-* Definition of done
+* [Definition of done](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#definition-of-done)
 
 ## User story
 Ik had de keuze uit twee Visual thinking user stories:
