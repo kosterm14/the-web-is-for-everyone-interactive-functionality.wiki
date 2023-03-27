@@ -1,5 +1,5 @@
 * [Get](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen#get)
-* Post
+* [Post](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen#post)
 * Data
 
 ## Get
