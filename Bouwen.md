@@ -3,7 +3,7 @@
 * [Data](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Bouwen#data)
 
 ## Get
-```
+``` node
 server.get('/form', (request, response) => {
     const url = "https://api.visualthinking.fdnd.nl/api/v1/comments?id=clbm2lst10kxy0aw1lnu15898&first=1000"
 
@@ -15,7 +15,7 @@ server.get('/form', (request, response) => {
 Ik geef de api aan met de url en zet die url dan om in data (een json file) die ik render op de formulier pagina.
 
 ## Post
-```
+``` node
 server.post('/form', (request, response) => {
 
     const baseurl = "https://api.visualthinking.fdnd.nl/api/v1/"
@@ -40,7 +40,7 @@ server.post('/form', (request, response) => {
 ```
 Ik gebruik een combinatie van baseurl en 'comments' om zo de url https://api.visualthinking.fdnd.nl/api/v1/comments te maken. 
 
-```
+``` html
 <input type="hidden" name="methodId" id="methodId" placeholder="..."
                             value="clbm2lst10kxy0aw1lnu15898" />
 ```
@@ -56,7 +56,7 @@ Dit zijn:
 * text
 * methodId
 
-```
+``` html
 <form action="/form" method="post">
             <% if(locals.error !==undefined){ %>
                 <p class="message">
