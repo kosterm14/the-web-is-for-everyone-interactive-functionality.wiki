@@ -1,6 +1,7 @@
 * [Wireflow](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen#wireflow)
 * [Figma ontwerp](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen#figma-ontwerp)
 * [Uiteindelijke ontwerp](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen#uiteindelijke-ontwerp)
+* Mobiel ontwerp
 
 ## Wireflow
 
@@ -39,3 +40,6 @@ Toen voegde ik het formulier toe.
 Ik koos er uiteindelijk ook voor om de geplaatste comments te laten zien op de pagina en ik heb wat decoratieve animaties toegevoegd in de footer.
 
 <img src ="https://user-images.githubusercontent.com/61830362/227901945-e092e03b-73ba-4e5d-8645-0dc77e26915c.png" width= 500px>
+
+## Mobiel ontwerp
+Ik heb in Figma een ontwerp gemaakt voor een mobiele versie van mijn website
