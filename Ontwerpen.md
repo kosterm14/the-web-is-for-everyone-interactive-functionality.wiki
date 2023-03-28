@@ -1,7 +1,7 @@
 * [Wireflow](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen#wireflow)
 * [Figma ontwerp](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen#figma-ontwerp)
 * [Uiteindelijke ontwerp](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen#uiteindelijke-ontwerp)
-* Mobiel ontwerp
+* [Mobiel ontwerp](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Ontwerpen#mobiel-ontwerp)
 
 ## Wireflow
 
