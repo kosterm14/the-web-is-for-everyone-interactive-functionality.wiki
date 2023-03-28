@@ -34,8 +34,6 @@ Toen voegde ik het formulier toe.
 
 <img src ="https://user-images.githubusercontent.com/61830362/227899887-f5f6d204-8d28-4974-99ba-14e1b30a7347.png" width= 500px>
 
-[Figma prototype nieuwe pagina](https://www.figma.com/file/tjRrdMx5QkQiJ8wHnjmvPs/Feedback?node-id=0%3A1&t=LSWdTTiAO8Lrxzpx-1)
-
 ## Uiteindelijke ontwerp
 Ik koos er uiteindelijk ook voor om de geplaatste comments te laten zien op de pagina en ik heb wat decoratieve animaties toegevoegd in de footer.
 
