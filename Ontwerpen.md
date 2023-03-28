@@ -41,3 +41,5 @@ Ik koos er uiteindelijk ook voor om de geplaatste comments te laten zien op de p
 
 ## Mobiel ontwerp
 Ik heb in Figma een ontwerp gemaakt voor een mobiele versie van mijn website
+
+<img src= "https://user-images.githubusercontent.com/61830362/228298304-9714675d-bacf-4191-823c-9dab6415722d.png" width= 500px>
