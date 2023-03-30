@@ -5,19 +5,26 @@
 
 ## Get
 ``` node
-server.get('/form', (request, response) => {
+server.get('/method/:slug/form', (request, response) => {
     const url = "https://api.visualthinking.fdnd.nl/api/v1/comments?id=clbm2lst10kxy0aw1lnu15898&first=1000"
+    const url2 = "https://api.visualthinking.fdnd.nl/api/v1/"
 
-    fetchJson(url).then((data) => {
+    let detailPageUrl = url2 + "method/" + request.params.slug;
+
+    // fetchJson(url).then((data) => {
+    //     response.render('form', data)
+    // })
+
+    fetchJson(detailPageUrl).then((data) => {
         response.render('form', data)
     })
 })
 ```
-Ik geef de api aan met de url en zet die url dan om in data (een json file) die ik render op de formulier pagina.
+Ik geef de api aan met de url en zet die url dan om in data (een json file) die ik render op de formulier pagina. Ik probeerde twee verschillende api's mee te geven maar dit lukt me jammer genoeg niet.
 
 ## Post
 ``` node
-server.post('/form', (request, response) => {
+server.post('/method/:slug/form', (request, response) => {
 
     const baseurl = "https://api.visualthinking.fdnd.nl/api/v1/"
     const url = `${baseurl}comments`
@@ -39,13 +46,13 @@ server.post('/form', (request, response) => {
     })
 })
 ```
-Ik gebruik een combinatie van baseurl en 'comments' om zo de url https://api.visualthinking.fdnd.nl/api/v1/comments te maken. 
+Ik gebruik een combinatie van baseurl en 'comments' om zo de url https://api.visualthinking.fdnd.nl/api/v1/comments te maken. De "/method/:slug/form" geeft aan dat je de comment op de pagina van de huidige method plaatst.
 
 ``` html
 <input type="hidden" name="methodId" id="methodId" placeholder="..."
-                            value="clbm2lst10kxy0aw1lnu15898" />
+                            value="<%= method.id %>" />
 ```
-In de html geef ik ook een value mee aan de methodId (clbm2lst10kxy0aw1lnu15898om) zo de volledige url https://api.visualthinking.fdnd.nl/api/v1/comments?id=clbm2lst10kxy0aw1lnu15898 te krijgen. Dit is het linkadres waar ik naar post.
+In de html geef ik ook een value mee aan de methodId om zo de volledige url https://api.visualthinking.fdnd.nl/api/v1/comments?id="de id van de huidige method" te krijgen. Dit is het linkadres waar ik naar post.
 
 ## Data
 De api geeft aan welke informatie je mee moet geven om te posten.
@@ -58,7 +65,7 @@ Dit zijn:
 * methodId
 
 ``` html
-<form action="/form" method="post">
+<form action="/method/:slug/form" method="post">
             <% if(locals.error !==undefined){ %>
                 <p class="message">
                     <%= error %>
@@ -82,13 +89,27 @@ Dit zijn:
                     </fieldset>
         </form>
 ```
-In dit formulier geeft de gebruiker mij de author en text die ik nodig heb. De methodId is altijd hetzelfde, dit is namelijk de methodId van de huidige werkvorm.
+In dit formulier geeft de gebruiker mij de author en text die ik nodig heb. De methodId is dynamisch, dit is namelijk de methodId van de huidige werkvorm. Dit input veld heb ik hidden gemaakt omdat de gebruiker dit zelf niet mee hoeft te geven.
 
 ## Mobiel
 Ik heb deze media query gebruikt om een mobiele versie te maken van mijn webpagina's 
 
 ```css
+/* Mobile */
 @media only screen and (max-width: 38.4rem) {
+
+    /* index */
+    .searchbar {
+        padding-left: 1.4rem !important;
+    }
+
+    .methods {
+        padding-left: 0rem !important;
+    }
+
+    .method {
+        width: 100% !important;
+    }
 
     /* header */
     .logo {
@@ -119,24 +140,6 @@ Ik heb deze media query gebruikt om een mobiele versie te maken van mijn webpagi
         flex-wrap: wrap;
         padding-right: 0rem;
         padding-left: 0.5rem;
-    }
-
-    /* feedback */
-    .form {
-        flex-wrap: wrap;
-        flex-direction: column-reverse;
-    }
-
-    form {
-        width: 100%;
-    }
-
-    .hexUp,
-    .hexDown {
-        width: calc(300px/8);
-        height: calc(275px/8);
-        clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
-        background: var(--yellow);
     }
 
     /* template */
@@ -179,6 +182,10 @@ Ik heb deze media query gebruikt om een mobiele versie te maken van mijn webpagi
         margin-top: 1rem;
     }
 
+    .tag {
+        margin-right: 0.8rem;
+    }
+
     .full-s {
         flex-direction: column;
         margin-left: 0rem;
@@ -216,6 +223,24 @@ Ik heb deze media query gebruikt om een mobiele versie te maken van mijn webpagi
     .carousel-button-left,
     .carousel-button-right {
         top: 25%;
+    }
+
+    /* feedback */
+    .form {
+        flex-wrap: wrap;
+        flex-direction: column-reverse;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    .hexUp,
+    .hexDown {
+        width: calc(300px/8);
+        height: calc(275px/8);
+        clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+        background: var(--yellow);
     }
 }
 ```
