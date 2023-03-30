@@ -92,7 +92,7 @@ Dit zijn:
 In dit formulier geeft de gebruiker mij de author en text die ik nodig heb. De methodId is dynamisch, dit is namelijk de methodId van de huidige werkvorm. Dit input veld heb ik hidden gemaakt omdat de gebruiker dit zelf niet mee hoeft te geven.
 
 ## Mobiel
-Ik heb deze media query gebruikt om een mobiele versie te maken van mijn webpagina's 
+Ik heb deze media query gebruikt om een mobiele versie te maken van mijn webpagina's. De onderstaande code zal alleen gebruikt worden als het formaat van het apparaat een width heeft van maximaal 38.4 rem. Een mobiel formaat dus.
 
 ```css
 /* Mobile */
