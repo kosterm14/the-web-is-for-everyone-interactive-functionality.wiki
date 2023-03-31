@@ -31,3 +31,5 @@ De browsers waarom ik getest heb zijn:
 
 ### Bevindingen
 Ik kwam erachter dat mijn website goed responsive is op mobiele apparaten, maar niet voor tablet formaten.
+
+Er zijn 5 [nieuwe issues](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) gekomen vandaag.
