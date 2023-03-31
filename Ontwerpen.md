@@ -46,6 +46,6 @@ Ik heb in Figma een ontwerp gemaakt voor een mobiele versie van mijn website
 <img src= "https://user-images.githubusercontent.com/61830362/228298304-9714675d-bacf-4191-823c-9dab6415722d.png" width= 200px>
 
 ## Overzichtspagina
-Ik heb besloten om een overzichtspagina te maken naast mijn detailpagina. Omdat dit een impulsieve beslissing was heb ik hier jammer genoeg geen ontwerp voor gemaakt.
+Ik heb besloten om een overzichtspagina te maken naast mijn detailpagina. Omdat dit een impulsieve beslissing was heb ik hier jammer genoeg geen ontwerp voor gemaakt. Ik koos ervoor om de borders een soort tekenachtige look&feel te geven omdat Visual Thinking erg op tekenen gericht is.
 
 <img src= "https://user-images.githubusercontent.com/61830362/229062528-8e8d815c-77c2-477a-aef2-0b8272d4bc25.png" width=500px>
