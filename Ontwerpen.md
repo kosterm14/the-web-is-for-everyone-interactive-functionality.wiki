@@ -43,3 +43,8 @@ Ik koos er uiteindelijk ook voor om de geplaatste comments te laten zien op de p
 Ik heb in Figma een ontwerp gemaakt voor een mobiele versie van mijn website
 
 <img src= "https://user-images.githubusercontent.com/61830362/228298304-9714675d-bacf-4191-823c-9dab6415722d.png" width= 200px>
+
+## Overzichtspagina
+Ik heb besloten om een overzichtspagina te maken naast mijn detailpagina. Omdat dit een impulsieve beslissing was heb ik hier jammer genoeg geen ontwerp voor gemaakt.
+
+<img src= "https://user-images.githubusercontent.com/61830362/229062528-8e8d815c-77c2-477a-aef2-0b8272d4bc25.png" width=500px>
