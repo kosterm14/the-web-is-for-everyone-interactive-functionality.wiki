@@ -15,3 +15,14 @@ Hierboven is een foto te zien tijdens mijn uitleg aan het groepje (met Berat lin
 Ik heb vandaag ook een issue gekregen die [hier](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) te vinden is.
 
 ## Code/Design review (31/03)
+We hadden een code/design review vandaag waarin we met onze projectgroep (Visual Thinking) onze websites getest hebben op verschillende devices.
+
+### Apparaten
+Ik heb getest op twee verschillende apparaten:
+* Mijn laptop (Acer Nitro 5)
+* Mijn telefoon (iPhone 14 Pro Max)
+
+### Browsers
+De browsers waarom ik getest heb zijn:
+* Google Chrome (Versie 111.0.5563.65 (Officiële build) (64-bits)
+* Safari (Versie 16.1.2)
