@@ -21,8 +21,10 @@ We hadden een code/design review vandaag waarin we met onze projectgroep (Visual
 Ik heb getest op twee verschillende apparaten:
 * Mijn laptop (Acer Nitro 5)
 * Mijn telefoon (iPhone 14 Pro Max)
+* Ivar's tablet (Windows Surface)
 
 ### Browsers
 De browsers waarom ik getest heb zijn:
 * Google Chrome (Versie 111.0.5563.65 (Officiële build) (64-bits)
 * Safari (Versie 16.1.2)
+* Microsoft Edge (Versie 42.17134.1.0)
