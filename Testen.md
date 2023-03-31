@@ -25,11 +25,12 @@ Ik heb getest op twee verschillende apparaten:
 
 ### Browsers
 De browsers waarom ik getest heb zijn:
-* Google Chrome (Versie 111.0.5563.65 (Officiële build) (64-bits)
+* Google Chrome (Versie 111.0.5563.65 Officiële build) (64-bits)
 * Safari (Versie 16.1.2)
 * Microsoft Edge (Versie 42.17134.1.0)
+* Firefox (Versie 111.0.1) (32-bit)
 
 ### Bevindingen
-Ik kwam erachter dat mijn website goed responsive is op mobiele apparaten, maar niet voor tablet formaten.
+Ik kwam erachter dat mijn website goed responsive is op mobiele apparaten, maar niet voor tablet formaten. Ook kwam ik erachter dat Firefox alle input velden anders toont dan de andere browsers waardoor het er anders uitziet. Ook de mobiele versie ziet er niet uit zoals het hoort op Firefox.
 
-Er zijn 5 [nieuwe issues](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) gekomen vandaag.
+Er zijn 7 [nieuwe issues](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) gekomen vandaag.
