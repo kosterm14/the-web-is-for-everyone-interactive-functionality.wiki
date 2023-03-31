@@ -28,3 +28,6 @@ De browsers waarom ik getest heb zijn:
 * Google Chrome (Versie 111.0.5563.65 (Officiële build) (64-bits)
 * Safari (Versie 16.1.2)
 * Microsoft Edge (Versie 42.17134.1.0)
+
+### Bevindingen
+Ik kwam erachter dat mijn website goed responsive is op mobiele apparaten, maar niet voor tablet formaten.
