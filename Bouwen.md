@@ -20,7 +20,27 @@ server.get('/method/:slug/form', (request, response) => {
     })
 })
 ```
-Ik geef de api aan met de url en zet die url dan om in data (een json file) die ik render op de formulier pagina. Ik probeerde twee verschillende api's mee te geven maar dit lukt me jammer genoeg niet.
+Ik geef de api aan met de url en zet die url dan om in data (een json file) die ik render op de formulier pagina. Ik probeerde twee verschillende API's mee te geven maar dit lukt me jammer genoeg niet.
+
+### UPDATE
+
+``` node
+server.get('/method/:slug/form', (request, response) => {
+
+    const baseurl = "https://api.visualthinking.fdnd.nl/api/v1/"
+    const commentUrl = `${baseurl}comments` + "?id=" + request.query.id
+
+    let detailPageUrl = baseurl + "method/" + request.params.slug;
+
+    fetchJson(detailPageUrl).then((data) => {
+        fetchJson(commentUrl).then((data2) => {
+            const newdata = { detail: data, form: data2, slug: request.params.slug }
+            response.render('form', newdata)
+        })
+    })
+})
+```
+Het is me inmiddels met de hulp van Suus wel gelukt om data uit twee verschillende API's mee te geven. Ik doe dit door een variabele aan te maken die newdata heet en deze de data van beide url's mee te geven, plus de slug. Het slug gedeelte is een extraatje, het is niet noodzakelijk.
 
 ## Post
 ``` node
@@ -33,11 +53,8 @@ server.post('/method/:slug/form', (request, response) => {
         let newComment = { ...request.body }
 
         if (data.success) {
-            response.redirect('/?memberPosted=true')
-            // TODO: squad meegeven, message meegeven
-            // TODO: Toast meegeven aan de homepagina
+            response.redirect("/method/" + request.params.slug + "/form?id=" + request.body.methodId)
         } else {
-            // response.redirect('/new/?memberPosted=false')
             const errormessage = `${data.message}: Werkt niet:(`
             const newdata = { error: errormessage, values: newComment }
 
@@ -46,11 +63,11 @@ server.post('/method/:slug/form', (request, response) => {
     })
 })
 ```
-Ik gebruik een combinatie van baseurl en 'comments' om zo de url https://api.visualthinking.fdnd.nl/api/v1/comments te maken. De "/method/:slug/form" geeft aan dat je de comment op de pagina van de huidige method plaatst.
+Ik gebruik een combinatie van baseurl en 'comments' om zo de url https://api.visualthinking.fdnd.nl/api/v1/comments te maken. De "/method/:slug/form" geeft aan dat je de comment op de pagina van de huidige method plaatst. Het stukje code bij de if (data.success) is een redirect naar de huidige pagina waardoor je pagina refreshed en je de geplaatste comment meteen ziet.
 
 ``` html
 <input type="hidden" name="methodId" id="methodId" placeholder="..."
-                            value="<%= method.id %>" />
+                            value="<%= detail.method.id %>" />
 ```
 In de html geef ik ook een value mee aan de methodId om zo de volledige url https://api.visualthinking.fdnd.nl/api/v1/comments?id="de id van de huidige method" te krijgen. Dit is het linkadres waar ik naar post.
 
@@ -65,7 +82,7 @@ Dit zijn:
 * methodId
 
 ``` html
-<form action="/method/:slug/form" method="post">
+<form action="/method/<%= detail.method.slug %>/form" method="post">
             <% if(locals.error !==undefined){ %>
                 <p class="message">
                     <%= error %>
@@ -82,8 +99,7 @@ Dit zijn:
                         <input required type="text" name="text" id="text" placeholder="..." />
 
                         <label for="methodId"></label>
-                        <input type="hidden" name="methodId" id="methodId" placeholder="..."
-                            value="clbm2lst10kxy0aw1lnu15898" />
+                        <input type="hidden" name="methodId" id="methodId" value="<%= detail.method.id %>" />
 
                         <input class="submit-button" type="submit" value="Verzend" />
                     </fieldset>
