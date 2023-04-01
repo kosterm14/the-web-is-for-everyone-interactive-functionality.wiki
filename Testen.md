@@ -35,7 +35,7 @@ Ik kwam erachter dat mijn website goed responsive is op mobiele apparaten, maar 
 
 Ik heb voor deze issues een fix gevonden en die toegepast:
 
-<img src= "https://user-images.githubusercontent.com/61830362/229300391-4ba62a20-2468-4065-8bec-7cfcf262e965.png" width=600px>
+<img src= "https://user-images.githubusercontent.com/61830362/229301026-dd9fcf01-e9e2-4a3e-91f0-859ad044b7af.png" width=600px>
 
 
 Er zijn 7 [nieuwe issues](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) gekomen vandaag.
