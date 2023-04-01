@@ -33,4 +33,9 @@ De browsers waarom ik getest heb zijn:
 ### Bevindingen
 Ik kwam erachter dat mijn website goed responsive is op mobiele apparaten, maar niet voor tablet formaten. Ook kwam ik erachter dat Firefox alle input velden anders toont dan de andere browsers waardoor het er anders uitziet. Ook de mobiele versie ziet er niet uit zoals het hoort op Firefox.
 
+Ik heb voor deze issues een fix gevonden en die toegepast:
+
+<img src= "https://user-images.githubusercontent.com/61830362/229300391-4ba62a20-2468-4065-8bec-7cfcf262e965.png" width=600px>
+
+
 Er zijn 7 [nieuwe issues](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) gekomen vandaag.
