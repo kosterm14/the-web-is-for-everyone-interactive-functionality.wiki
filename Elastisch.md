@@ -56,14 +56,12 @@ button:hover {
     transform: scale(1.05);
 }
 ```
-
-Ik ben nog niet echt blij met het eind resultaat maar ga het wegens tijdsnood hierbij moeten laten.
-
-## Page transitions
+## Animaties
+Ook heb ik gebruik gemaakt van [Animate.css](https://animate.style/) om webkit animaties te krijgen die de methods in mijn overzichtpagina elastischer maken.
 
 ```css
 .method {
--webkit-animation-duration: 1s;
+    -webkit-animation-duration: 1s;
     animation-duration: 1s;
     -webkit-animation-duration: var(--animate-duration);
     animation-duration: var(--animate-duration);
@@ -78,6 +76,45 @@ Ik ben nog niet echt blij met het eind resultaat maar ga het wegens tijdsnood hi
     animation-name: bounceIn;
 }
 ```
+
+## Page transitions
+Ik heb met behulp van [Animate.css](https://animate.style/) ook page transitions toegevoegd aan mijn pagina's
+
+```css
+    -webkit-animation-duration: 1s;
+    animation-duration: 1s;
+    -webkit-animation-duration: var(--animate-duration);
+    animation-duration: var(--animate-duration);
+    -webkit-animation-fill-mode: both;
+    animation-fill-mode: both;
+
+    -webkit-animation-name: jackInTheBox;
+    animation-name: jackInTheBox;
+
+    @keyframes jackInTheBox {
+    0% {
+        opacity: 0;
+        -webkit-transform: scale(.1) rotate(30deg);
+        transform: scale(.1) rotate(30deg);
+        -webkit-transform-origin: center bottom;
+        transform-origin: center bottom;
+    }
+    50% {
+        -webkit-transform: rotate(-10deg);
+        transform: rotate(-10deg);
+    }
+    70% {
+        -webkit-transform: rotate(3deg);
+        transform: rotate(3deg);
+    }
+    100% {
+        opacity: 1;
+        -webkit-transform: scale(1);
+        transform: scale(1);
+    }
+}
+```
+
 
 
 
