@@ -1,3 +1,10 @@
+* [Wensen opdrachtgever](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Elastisch#wensen-opdrachtgever)
+* [Elastisch](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Elastisch#elastisch)
+* [Hoe ga ik dit doen](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Elastisch#hoe-ga-ik-dit-doen)
+* [Pseudo classes](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Elastisch#pseudo-classes)
+* [Animaties](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Elastisch#animaties)
+* [Page transitions](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Elastisch#page-transitions)
+
 ## Wensen opdrachtgever
 <img src= "https://user-images.githubusercontent.com/61830362/230020960-7257764f-edb8-4f09-bb95-b242dd9084d1.jpg" width= 200px>
 
