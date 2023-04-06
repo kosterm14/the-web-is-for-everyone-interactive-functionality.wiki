@@ -9,6 +9,9 @@ Ik had de keuze uit twee Visual thinking user stories:
 
 Ik koos voor de eerste.
 
+## Wat moet ik hiervoor doen
+
+
 ## Doel van deze opdracht
 
 Je leert hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is.
