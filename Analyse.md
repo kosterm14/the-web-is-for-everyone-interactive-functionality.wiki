@@ -13,6 +13,9 @@ Ik koos voor de eerste.
 ## Wat moet ik hiervoor doen
 
 
+## Moeilijkheden
+
+
 ## Doel van deze opdracht
 
 Je leert hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is.
