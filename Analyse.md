@@ -12,13 +12,16 @@ Ik had de keuze uit twee Visual thinking user stories:
 Ik koos voor de eerste.
 
 ## Wat moet ik hiervoor doen
-
+> Als docent wil ik een reactie kunnen schrijven op een werkvorm zodat ik zelf kan aangeven wat ik de toegevoegde waarde vind van een werkvorm
+- Reacties posten
+- API data fetchen
 
 ## Moeilijkheden
-
+- Routing in Node
+- Meerdere API's gebruiken op dezelfde pagina
+- Post functie
 
 ## Doel van deze opdracht
-
 Je leert hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is.
 
 ## Definition of done
