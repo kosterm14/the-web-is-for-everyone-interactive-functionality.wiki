@@ -20,6 +20,7 @@ Ik koos voor de eerste.
 - Routing in Node
 - Meerdere API's gebruiken op dezelfde pagina
 - Post functie
+- Dynamisch formulier
 
 ## Doel van deze opdracht
 Je leert hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is.
