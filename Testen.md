@@ -41,6 +41,19 @@ Ik heb voor deze issues een fix gevonden en die toegepast:
 Er zijn 7 [nieuwe issues](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) gekomen vandaag.
 
 ## Feedback opdrachtgever
-
+We lieten vandaag onze websites zien aan onze opdrachtgever. Ze gaf me na mijn presentatie wat feedback, deze feedback is hieronder te vinden.
 
 <img src= "https://user-images.githubusercontent.com/61830362/230337413-e6bbb2cb-2cc5-4575-9497-31fe169ca395.jpg" width= 400px>
+
+Feedback:
+- Animaties zijn een beetje te overdreven (Kies het een of het ander, of bounce of slide)
+- Niet alles wat je hebt hoef je te gebruiken, het is een beetje te veel (Qua vormgeving)
+- Je komt met goede ideeën
+- Je overzicht borders zijn niet in de huisstijl
+- Het is goed dat je het elastisch hebt gemaakt
+- Probeer de clean look van Eliza's website te combineren met de functionaliteit van jouw website
+- De easter eggs bij je feedback pagina zijn erg leuk (alleen een beetje te heftig)
+- De term "comment section" is een beetje te technisch voor de gebruiker
+- Je kunt een if statement gebruiken om namen die lelijk zijn in de api (bijvoorbeeld "a4_paper") te veranderen op je website
+- De overzicht pagina kaartjes zijn goed, het is goed dat je alles in een hebt gezet
+- Je kunt extra informatie tonen op :hover (bijvoorbeeld categorieën, materialen, duur)
