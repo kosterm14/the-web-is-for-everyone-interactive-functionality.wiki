@@ -39,3 +39,8 @@ Ik heb voor deze issues een fix gevonden en die toegepast:
 
 
 Er zijn 7 [nieuwe issues](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/issues) gekomen vandaag.
+
+## Feedback opdrachtgever
+
+
+<img src= "https://user-images.githubusercontent.com/61830362/230337413-e6bbb2cb-2cc5-4575-9497-31fe169ca395.jpg" width= 400px>
