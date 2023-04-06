@@ -1,5 +1,6 @@
 * [Code/Design review (24/03)](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Testen#codedesign-review-2403)
 * [Code/Design review (31/03)](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Testen#codedesign-review-3103)
+* [Feedback opdrachtgever](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Testen#feedback-opdrachtgever)
 
 ## Code/Design review (24/03)
 We hadden vandaag een code/design review van de eerste versie van onze interactieve toepassing.
