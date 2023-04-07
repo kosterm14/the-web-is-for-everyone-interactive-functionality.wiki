@@ -22,7 +22,7 @@ server.get('/method/:slug/form', (request, response) => {
 ```
 Ik geef de api aan met de url en zet die url dan om in data (een json file) die ik render op de formulier pagina. Ik probeerde twee verschillende API's mee te geven maar dit lukt me jammer genoeg niet.
 
-UPDATE
+### UPDATE
 
 ``` node
 server.get('/method/:slug/form', (request, response) => {
