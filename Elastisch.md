@@ -20,6 +20,11 @@ Hierboven is een voorbeeld van wat ik in gedachte heb als ik aan elastisch denk.
 ## Hoe ga ik dit doen
 Ik ga proberen gebruik te maken van [Barba](https://barba.js.org/) en [Swup](https://swup.js.org/) om inspiratie op te doen. Dit zijn twee websites met als focus het maken van page transitions. Deze inspiratie ga ik gebruiken om al mijn knoppen elastischer te maken. Ik ga voornamelijk Barba gebruiken omdat die er naar mijn mening elastischer uitziet.
 
+Ik ben door Cyd op deze websites gekomen.
+
+<img src= "https://user-images.githubusercontent.com/61830362/230775966-51d80eed-af4a-4b47-8ee7-64bd247ba4ab.png" width=700px>
+
+
 ## Pseudo classes
 Ik heb gebruik gemaakt van keyframe animaties die de grootte van knoppen veranderen als je erop klikt. Ook verander ik de grootte en kleur als je muis over de knop zit. Ik heb dit gedaan met de pseudo classes `:active` en `:hover`
 
