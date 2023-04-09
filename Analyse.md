@@ -1,8 +1,8 @@
 * [User story](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#user-story)
-* [Doel van de opdracht](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#doel-van-deze-opdracht)
-* [Definition of done](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#definition-of-done)
 * [Wat moet ik hiervoor doen](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#wat-moet-ik-hiervoor-doen)
 * [Moeilijkheden](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#moeilijkheden)
+* [Doel van de opdracht](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#doel-van-deze-opdracht)
+* [Definition of done](https://github.com/kosterm14/the-web-is-for-everyone-interactive-functionality/wiki/Analyse#definition-of-done)
 
 ## User story
 Ik had de keuze uit twee Visual thinking user stories:
